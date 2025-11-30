@@ -1,0 +1,24 @@
+{
+  "name": "autosizes",
+  "version": "1.0.0",
+  "description": "A simple utility package for autosizing functionality",
+  "type": "module",
+  "main": "autosize.js",
+  "exports": {
+    ".": "./autosize.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "autosize",
+    "resize",
+    "utility"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
